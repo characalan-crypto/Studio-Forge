@@ -1,2 +1,5 @@
-# Studio-Forge
-Lleva tus modelos locales de IA directamente a Roblox Studio con Studio Forge. Crea scripts, modifica objetos y automatiza tu flujo de trabajo en tiempo real, sin salir del editor y con total privacidad. ¡Tu IA local ahora tiene manos dentro de Studio!
+Studio Forge para Windows: Conecta tus modelos de IA locales directamente a Roblox Studio
+
+Studio Forge es una solución integral de automatización e integración diseñada específicamente para Windows que conecta tus modelos de inteligencia artificial ejecutados de forma local directamente con el entorno de desarrollo de Roblox Studio.
+Durante mucho tiempo, integrar la inteligencia artificial en el desarrollo de experiencias de Roblox ha significado depender de servicios en la nube, pagar suscripciones mensuales, sufrir límites de uso y perder horas copiando y pegando fragmentos de código entre una ventana del navegador y el editor. Studio Forge cambia por completo ese paradigma.
+Al actuar como un puente nativo de alta velocidad entre tu entorno local en Windows y Roblox Studio, esta herramienta otorga a tus modelos de lenguaje (LLMs) la capacidad de observar la estructura de tu proyecto y ejecutar acciones directas sobre él en tiempo real. Con Studio Forge, tu IA deja de ser un simple chat de texto para convertirse en un asistente activo que construye, programa, edita, organiza y depura directamente dentro de tu juego.
